@@ -30,9 +30,9 @@ Plataformas: Linux, WSL2, AWS
 
 ## 📍 Como me encontrar
 
-- **LinkedIn:** [linkedin.com/in/seu-perfil](https://linkedin.com/in/seu-perfil)
-- **Email:** seu@email.com
-- **Portfólio:** [minha-jornada-dev](https://github.com/seu-usuario/minha-jornada-dev)
+- **LinkedIn:** 
+- **Email:** 
+- **Portfólio:**
 
 ---
 
