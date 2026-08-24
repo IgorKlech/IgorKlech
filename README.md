@@ -21,12 +21,6 @@ Plataformas: Linux, WSL2, AWS
 - 📚 Documentando meu aprendizado no repositório `minha-jornada-dev`
 - 💼 Disponível para **freelances** e **vagas remotas**
 
-## 💰 Serviços que ofereço
-
-- **Automação com Python** — R$ 500–2.000
-- **Setup Docker** — R$ 1.000–3.000
-- **Assistentes com IA** — R$ 1.500–8.000
-- **Consultoria DevOps/hora** — R$ 100–200/h
 
 ## 📍 Como me encontrar
 
